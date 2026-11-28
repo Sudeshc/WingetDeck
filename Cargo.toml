@@ -1,0 +1,25 @@
+[package]
+name = "winget_deck"
+version = "0.1.0"
+edition = "2021"
+authors = ["Sudesh"]
+license = "MIT"
+repository = "https://github.com/Sudeshc/WingetDeck"
+homepage = "https://github.com/Sudeshc/WingetDeck"
+description = "Modern Windows 11 GUI to visualize, search, install, update, uninstall, and batch-manage winget packages"
+keywords = ["winget", "windows", "gui", "package-manager", "egui"]
+categories = ["gui", "os::windows-apis"]
+
+[dependencies]
+eframe = "0.31"
+egui = "0.31"
+egui_extras = "0.31"
+rfd = "0.15"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+open = "5"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+strip = true
